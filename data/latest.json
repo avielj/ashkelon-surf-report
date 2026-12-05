@@ -1,6 +1,6 @@
 {
   "location": "Ashkelon (31.67, 34.57)",
-  "checked_at_ist": "2026-12-04T19:44+02:00",
+  "checked_at_ist": "2026-12-05T04:41+02:00",
   "sources": [
     "4surfers API (primary, surf height at break)",
     "Open-Meteo Marine",
@@ -11,11 +11,11 @@
     "seanow_ashkelon": {
       "best_window": null,
       "peak_tomorrow": null,
-      "now_m": "0.7-1.1"
+      "now_m": "0.9-1.3"
     },
     "seanow_delila": {
-      "recommended_window": "מחר, יום שבת 5.12.2026 , 06:00 - 09:00",
-      "recommended_score": 7.1
+      "recommended_window": "היום, יום שבת 5.12.2026 , 07:00 - 08:00",
+      "recommended_score": 7.4
     }
   },
   "camera": {
@@ -30,154 +30,6 @@
     "frame_source": "swellstock"
   },
   "days": [
-    {
-      "date": "2026-12-04",
-      "score": "GREEN",
-      "morning_window": [
-        6,
-        7,
-        8,
-        9,
-        10
-      ],
-      "wind_kmh": 22,
-      "wind_dir_deg": 227,
-      "wind_class": "onshore",
-      "wind_source": "4surfers",
-      "wind_note": "רוח 22 קמ״ש מהים (4surfers) — צ׳ופי",
-      "wind_disputed": false,
-      "morning_best_hour": 6,
-      "morning_surf_m": 1.04,
-      "morning_wave_m": 1.48,
-      "morning_period_s": 6.8,
-      "morning_wind_ms": null,
-      "morning_wind_dir": null,
-      "fs4_morning": {
-        "hour": 9,
-        "surf_m": 1.6,
-        "period_s": 7.8,
-        "wind_kts": 12,
-        "wind_dir": 227,
-        "desc": "ראש",
-        "swell_m": 1.54
-      },
-      "fs4_score_source": true,
-      "best_hour": 14,
-      "wave_m": 1.52,
-      "period_s": 5.8,
-      "wave_dir": 287,
-      "wind_ms": null,
-      "wind_dir": null,
-      "wind_label": "?",
-      "hours": [
-        {
-          "hour": 6,
-          "wave_m": 1.48,
-          "period_s": 6.8,
-          "wave_dir": 301,
-          "wind_ms": null,
-          "wind_dir": null,
-          "surf_m": 1.04,
-          "wind_bad": false
-        },
-        {
-          "hour": 7,
-          "wave_m": 1.42,
-          "period_s": 6.8,
-          "wave_dir": 300,
-          "wind_ms": null,
-          "wind_dir": null,
-          "surf_m": 0.99,
-          "wind_bad": false
-        },
-        {
-          "hour": 8,
-          "wave_m": 1.38,
-          "period_s": 6.7,
-          "wave_dir": 300,
-          "wind_ms": null,
-          "wind_dir": null,
-          "surf_m": 0.97,
-          "wind_bad": false
-        },
-        {
-          "hour": 9,
-          "wave_m": 1.38,
-          "period_s": 6.5,
-          "wave_dir": 297,
-          "wind_ms": null,
-          "wind_dir": null,
-          "surf_m": 0.97,
-          "wind_bad": false
-        },
-        {
-          "hour": 10,
-          "wave_m": 1.4,
-          "period_s": 6.25,
-          "wave_dir": 294,
-          "wind_ms": null,
-          "wind_dir": null,
-          "surf_m": 0.98,
-          "wind_bad": false
-        },
-        {
-          "hour": 11,
-          "wave_m": 1.4,
-          "period_s": 6.05,
-          "wave_dir": 291,
-          "wind_ms": null,
-          "wind_dir": null
-        },
-        {
-          "hour": 12,
-          "wave_m": 1.44,
-          "period_s": 5.95,
-          "wave_dir": 290,
-          "wind_ms": null,
-          "wind_dir": null
-        },
-        {
-          "hour": 13,
-          "wave_m": 1.48,
-          "period_s": 5.85,
-          "wave_dir": 288,
-          "wind_ms": null,
-          "wind_dir": null
-        },
-        {
-          "hour": 14,
-          "wave_m": 1.52,
-          "period_s": 5.8,
-          "wave_dir": 287,
-          "wind_ms": null,
-          "wind_dir": null
-        },
-        {
-          "hour": 15,
-          "wave_m": 1.5,
-          "period_s": 5.8,
-          "wave_dir": 287,
-          "wind_ms": null,
-          "wind_dir": null
-        },
-        {
-          "hour": 16,
-          "wave_m": 1.46,
-          "period_s": 5.85,
-          "wave_dir": 288,
-          "wind_ms": 9.2,
-          "wind_dir": 239.3
-        },
-        {
-          "hour": 17,
-          "wave_m": 1.44,
-          "period_s": 5.85,
-          "wave_dir": 288,
-          "wind_ms": 9.2,
-          "wind_dir": 239.3
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "score": "YELLOW",
@@ -195,134 +47,134 @@
       "wind_note": "רוח 20 קמ״ש מהים (4surfers) — צ׳ופי — כיווני הרוח חלוקים בין המקורות (4surfers מהים, met.no מהצד) — מוריד דרגה",
       "wind_disputed": true,
       "morning_best_hour": 6,
-      "morning_surf_m": 1.02,
-      "morning_wave_m": 1.46,
-      "morning_period_s": 6.15,
-      "morning_wind_ms": 5.0,
-      "morning_wind_dir": 203.6,
+      "morning_surf_m": 1.01,
+      "morning_wave_m": 1.44,
+      "morning_period_s": 6.05,
+      "morning_wind_ms": 6.5,
+      "morning_wind_dir": 188.1,
       "fs4_morning": {
         "hour": 6,
-        "surf_m": 1.8,
+        "surf_m": 1.5,
         "period_s": 7.3,
         "wind_kts": 11,
         "wind_dir": 246,
-        "desc": "מעל ראש",
+        "desc": "כתף",
         "swell_m": 1.76
       },
       "fs4_score_source": true,
       "best_hour": 6,
-      "wave_m": 1.46,
-      "period_s": 6.15,
-      "wave_dir": 291,
-      "wind_ms": 5.0,
-      "wind_dir": 203.6,
+      "wave_m": 1.44,
+      "period_s": 6.05,
+      "wave_dir": 290,
+      "wind_ms": 6.5,
+      "wind_dir": 188.1,
       "wind_label": "sideshore",
       "hours": [
         {
           "hour": 6,
-          "wave_m": 1.46,
-          "period_s": 6.15,
-          "wave_dir": 291,
-          "wind_ms": 5.0,
-          "wind_dir": 203.6,
-          "surf_m": 1.02,
+          "wave_m": 1.44,
+          "period_s": 6.05,
+          "wave_dir": 290,
+          "wind_ms": 6.5,
+          "wind_dir": 188.1,
+          "surf_m": 1.01,
           "wind_bad": false
         },
         {
           "hour": 7,
-          "wave_m": 1.42,
-          "period_s": 6.15,
-          "wave_dir": 291,
-          "wind_ms": 5.7,
-          "wind_dir": 189.2,
-          "surf_m": 0.99,
+          "wave_m": 1.4,
+          "period_s": 6.05,
+          "wave_dir": 290,
+          "wind_ms": 6.1,
+          "wind_dir": 188.2,
+          "surf_m": 0.98,
           "wind_bad": false
         },
         {
           "hour": 8,
-          "wave_m": 1.38,
-          "period_s": 6.1,
-          "wave_dir": 291,
-          "wind_ms": 5.9,
-          "wind_dir": 175.0,
-          "surf_m": 0.97,
+          "wave_m": 1.36,
+          "period_s": 6.0,
+          "wave_dir": 290,
+          "wind_ms": 6.6,
+          "wind_dir": 184.8,
+          "surf_m": 0.95,
           "wind_bad": false
         },
         {
           "hour": 9,
-          "wave_m": 1.32,
-          "period_s": 6.05,
-          "wave_dir": 291,
-          "wind_ms": 6.7,
-          "wind_dir": 190.9,
-          "surf_m": 0.92,
+          "wave_m": 1.3,
+          "period_s": 6.0,
+          "wave_dir": 290,
+          "wind_ms": 5.6,
+          "wind_dir": 193.5,
+          "surf_m": 0.91,
           "wind_bad": false
         },
         {
           "hour": 10,
           "wave_m": 1.26,
-          "period_s": 6.05,
+          "period_s": 5.95,
           "wave_dir": 290,
-          "wind_ms": 6.6,
-          "wind_dir": 192.9,
-          "surf_m": 0.88,
+          "wind_ms": 6.3,
+          "wind_dir": 205.5,
+          "surf_m": 0.63,
           "wind_bad": false
         },
         {
           "hour": 11,
           "wave_m": 1.2,
-          "period_s": 6.0,
+          "period_s": 5.95,
           "wave_dir": 290,
           "wind_ms": 5.9,
-          "wind_dir": 212.6
+          "wind_dir": 224.8
         },
         {
           "hour": 12,
           "wave_m": 1.16,
-          "period_s": 5.95,
+          "period_s": 5.9,
           "wave_dir": 290,
-          "wind_ms": 5.4,
-          "wind_dir": 230.7
+          "wind_ms": 5.3,
+          "wind_dir": 228.8
         },
         {
           "hour": 13,
           "wave_m": 1.1,
           "period_s": 5.9,
-          "wave_dir": 289,
-          "wind_ms": 5.6,
-          "wind_dir": 247.9
+          "wave_dir": 290,
+          "wind_ms": 5.1,
+          "wind_dir": 238.6
         },
         {
           "hour": 14,
           "wave_m": 1.06,
           "period_s": 5.85,
-          "wave_dir": 289,
-          "wind_ms": 5.0,
-          "wind_dir": 245.8
+          "wave_dir": 290,
+          "wind_ms": 4.3,
+          "wind_dir": 257.2
         },
         {
           "hour": 15,
           "wave_m": 1.02,
           "period_s": 5.8,
-          "wave_dir": 289,
-          "wind_ms": 5.0,
-          "wind_dir": 230.2
+          "wave_dir": 290,
+          "wind_ms": 5.4,
+          "wind_dir": 248.4
         },
         {
           "hour": 16,
-          "wave_m": 0.98,
+          "wave_m": 1.0,
           "period_s": 5.8,
           "wave_dir": 289,
-          "wind_ms": 4.6,
-          "wind_dir": 237.2
+          "wind_ms": 3.9,
+          "wind_dir": 259.8
         },
         {
           "hour": 17,
-          "wave_m": 0.94,
-          "period_s": 5.8,
+          "wave_m": 0.96,
+          "period_s": 5.75,
           "wave_dir": 289,
-          "wind_ms": 4.1,
-          "wind_dir": 216.5
+          "wind_ms": 4.4,
+          "wind_dir": 241.3
         }
       ]
     },
@@ -341,11 +193,11 @@
       "wind_note": "רוח 24 קמ״ש מהצד (4surfers)",
       "wind_disputed": false,
       "morning_best_hour": 8,
-      "morning_surf_m": 0.53,
-      "morning_wave_m": 1.06,
-      "morning_period_s": 5.15,
-      "morning_wind_ms": 7.5,
-      "morning_wind_dir": 190.6,
+      "morning_surf_m": 0.6,
+      "morning_wave_m": 1.2,
+      "morning_period_s": 5.25,
+      "morning_wind_ms": 8.7,
+      "morning_wind_dir": 203.3,
       "fs4_morning": {
         "hour": 6,
         "surf_m": 0.8,
@@ -357,114 +209,114 @@
       },
       "fs4_score_source": true,
       "best_hour": 17,
-      "wave_m": 1.56,
-      "period_s": 5.9,
-      "wave_dir": 280,
-      "wind_ms": 9.8,
-      "wind_dir": 257.2,
+      "wave_m": 1.6,
+      "period_s": 6.05,
+      "wave_dir": 281,
+      "wind_ms": 7.8,
+      "wind_dir": 227.1,
       "wind_label": "onshore (מערבית, מבולגן)",
       "hours": [
         {
           "hour": 6,
-          "wave_m": 0.94,
-          "period_s": 5.3,
-          "wave_dir": 276,
-          "wind_ms": 7.1,
-          "wind_dir": 198.0,
-          "surf_m": 0.47,
-          "wind_bad": false
-        },
-        {
-          "hour": 7,
-          "wave_m": 1.0,
-          "period_s": 5.2,
-          "wave_dir": 274,
-          "wind_ms": 9.0,
-          "wind_dir": 195.4,
-          "surf_m": 0.5,
-          "wind_bad": false
-        },
-        {
-          "hour": 8,
           "wave_m": 1.06,
           "period_s": 5.15,
           "wave_dir": 272,
-          "wind_ms": 7.5,
-          "wind_dir": 190.6,
+          "wind_ms": 8.1,
+          "wind_dir": 196.8,
           "surf_m": 0.53,
           "wind_bad": false
         },
         {
-          "hour": 9,
-          "wave_m": 1.14,
-          "period_s": 5.15,
+          "hour": 7,
+          "wave_m": 1.12,
+          "period_s": 5.2,
           "wave_dir": 271,
-          "wind_ms": 9.3,
-          "wind_dir": 210.1
+          "wind_ms": 8.2,
+          "wind_dir": 201.6,
+          "surf_m": 0.56,
+          "wind_bad": false
+        },
+        {
+          "hour": 8,
+          "wave_m": 1.2,
+          "period_s": 5.25,
+          "wave_dir": 270,
+          "wind_ms": 8.7,
+          "wind_dir": 203.3,
+          "surf_m": 0.6,
+          "wind_bad": false
+        },
+        {
+          "hour": 9,
+          "wave_m": 1.28,
+          "period_s": 5.35,
+          "wave_dir": 270,
+          "wind_ms": 9.8,
+          "wind_dir": 205.7
         },
         {
           "hour": 10,
-          "wave_m": 1.2,
-          "period_s": 5.15,
-          "wave_dir": 270,
-          "wind_ms": 9.0,
-          "wind_dir": 216.2
+          "wave_m": 1.36,
+          "period_s": 5.4,
+          "wave_dir": 271,
+          "wind_ms": 10.9,
+          "wind_dir": 211.8
         },
         {
           "hour": 11,
-          "wave_m": 1.28,
-          "period_s": 5.2,
-          "wave_dir": 269,
-          "wind_ms": 10.3,
-          "wind_dir": 223.1
+          "wave_m": 1.44,
+          "period_s": 5.5,
+          "wave_dir": 271,
+          "wind_ms": 10.6,
+          "wind_dir": 219.2
         },
         {
           "hour": 12,
-          "wave_m": 1.34,
-          "period_s": 5.3,
-          "wave_dir": 270,
-          "wind_ms": 10.3,
-          "wind_dir": 228.0
+          "wave_m": 1.48,
+          "period_s": 5.55,
+          "wave_dir": 272,
+          "wind_ms": 10.4,
+          "wind_dir": 229.4
         },
         {
           "hour": 13,
-          "wave_m": 1.38,
-          "period_s": 5.4,
-          "wave_dir": 271,
-          "wind_ms": 9.5,
-          "wind_dir": 241.2
+          "wave_m": 1.52,
+          "period_s": 5.6,
+          "wave_dir": 273,
+          "wind_ms": 11.1,
+          "wind_dir": 232.2
         },
         {
           "hour": 14,
-          "wave_m": 1.44,
-          "period_s": 5.5,
-          "wave_dir": 272,
-          "wind_ms": 10.3,
-          "wind_dir": 236.4
+          "wave_m": 1.56,
+          "period_s": 5.65,
+          "wave_dir": 274,
+          "wind_ms": 9.7,
+          "wind_dir": 246.2
         },
         {
           "hour": 15,
-          "wave_m": 1.48,
-          "period_s": 5.65,
-          "wave_dir": 275,
-          "wind_ms": 9.8,
-          "wind_dir": 231.8
+          "wave_m": 1.58,
+          "period_s": 5.75,
+          "wave_dir": 276,
+          "wind_ms": 8.4,
+          "wind_dir": 250.0
         },
         {
           "hour": 16,
-          "wave_m": 1.52,
-          "period_s": 5.75,
-          "wave_dir": 277,
-          "wind_ms": 9.4,
-          "wind_dir": 245.3
+          "wave_m": 1.58,
+          "period_s": 5.9,
+          "wave_dir": 279,
+          "wind_ms": 10.5,
+          "wind_dir": 230.0
         },
         {
           "hour": 17,
-          "wave_m": 1.56,
-          "period_s": 5.9,
-          "wave_dir": 280,
-          "wind_ms": 9.8,
-          "wind_dir": 257.2
+          "wave_m": 1.6,
+          "period_s": 6.05,
+          "wave_dir": 281,
+          "wind_ms": 7.8,
+          "wind_dir": 227.1
         }
       ]
     },
@@ -483,11 +335,11 @@
       "wind_note": "רוח 37 קמ״ש מהים (4surfers) — צ׳ופי כבד, מוריד ל־צהוב לכל היותר — כדאי לשקול חוף מוגן: בר כוכבא ליד מרינה אשקלון",
       "wind_disputed": false,
       "morning_best_hour": 8,
-      "morning_surf_m": 2.35,
-      "morning_wave_m": 2.76,
-      "morning_period_s": 7.7,
-      "morning_wind_ms": 13.9,
-      "morning_wind_dir": 252.2,
+      "morning_surf_m": 2.41,
+      "morning_wave_m": 2.84,
+      "morning_period_s": 7.85,
+      "morning_wind_ms": 13.8,
+      "morning_wind_dir": 256.1,
       "fs4_morning": {
         "hour": 6,
         "surf_m": 2.8,
@@ -498,115 +350,115 @@
         "swell_m": 2.86
       },
       "fs4_score_source": true,
-      "best_hour": 14,
-      "wave_m": 2.96,
-      "period_s": 8.1,
-      "wave_dir": 291,
-      "wind_ms": 10.3,
-      "wind_dir": 267.2,
+      "best_hour": 11,
+      "wave_m": 2.9,
+      "period_s": 8.05,
+      "wave_dir": 290,
+      "wind_ms": 13.1,
+      "wind_dir": 254.4,
       "wind_label": "onshore (מערבית, מבולגן)",
       "hours": [
         {
           "hour": 6,
-          "wave_m": 2.66,
-          "period_s": 7.65,
-          "wave_dir": 292,
-          "wind_ms": 13.6,
-          "wind_dir": 261.2,
-          "surf_m": 2.26,
-          "wind_bad": true
-        },
-        {
-          "hour": 7,
-          "wave_m": 2.72,
-          "period_s": 7.65,
-          "wave_dir": 291,
-          "wind_ms": 13.8,
-          "wind_dir": 253.9,
-          "surf_m": 2.31,
-          "wind_bad": true
-        },
-        {
-          "hour": 8,
           "wave_m": 2.76,
-          "period_s": 7.7,
+          "period_s": 7.75,
           "wave_dir": 291,
-          "wind_ms": 13.9,
-          "wind_dir": 252.2,
+          "wind_ms": 13.4,
+          "wind_dir": 257.0,
           "surf_m": 2.35,
           "wind_bad": true
         },
         {
-          "hour": 9,
+          "hour": 7,
           "wave_m": 2.8,
           "period_s": 7.8,
           "wave_dir": 291,
-          "wind_ms": 13.9,
-          "wind_dir": 252.2
+          "wind_ms": 13.3,
+          "wind_dir": 256.3,
+          "surf_m": 2.38,
+          "wind_bad": true
         },
         {
-          "hour": 10,
+          "hour": 8,
           "wave_m": 2.84,
+          "period_s": 7.85,
+          "wave_dir": 291,
+          "wind_ms": 13.8,
+          "wind_dir": 256.1,
+          "surf_m": 2.41,
+          "wind_bad": true
+        },
+        {
+          "hour": 9,
+          "wave_m": 2.86,
           "period_s": 7.9,
           "wave_dir": 291,
           "wind_ms": 13.9,
-          "wind_dir": 252.2
+          "wind_dir": 255.6
+        },
+        {
+          "hour": 10,
+          "wave_m": 2.88,
+          "period_s": 8.0,
+          "wave_dir": 290,
+          "wind_ms": 13.2,
+          "wind_dir": 256.1
         },
         {
           "hour": 11,
-          "wave_m": 2.88,
-          "period_s": 8.0,
-          "wave_dir": 291,
-          "wind_ms": 10.3,
-          "wind_dir": 267.2
+          "wave_m": 2.9,
+          "period_s": 8.05,
+          "wave_dir": 290,
+          "wind_ms": 13.1,
+          "wind_dir": 254.4
         },
         {
           "hour": 12,
-          "wave_m": 2.9,
+          "wave_m": 2.88,
           "period_s": 8.05,
-          "wave_dir": 291,
-          "wind_ms": 10.3,
-          "wind_dir": 267.2
+          "wave_dir": 290,
+          "wind_ms": 12.6,
+          "wind_dir": 262.2
         },
         {
           "hour": 13,
-          "wave_m": 2.94,
-          "period_s": 8.1,
-          "wave_dir": 291,
-          "wind_ms": 10.3,
-          "wind_dir": 267.2
+          "wave_m": 2.86,
+          "period_s": 8.05,
+          "wave_dir": 290,
+          "wind_ms": 12.7,
+          "wind_dir": 259.9
         },
         {
           "hour": 14,
-          "wave_m": 2.96,
-          "period_s": 8.1,
-          "wave_dir": 291,
-          "wind_ms": 10.3,
-          "wind_dir": 267.2
+          "wave_m": 2.84,
+          "period_s": 8.05,
+          "wave_dir": 290,
+          "wind_ms": 13.1,
+          "wind_dir": 264.6
         },
         {
           "hour": 15,
-          "wave_m": 2.94,
-          "period_s": 8.1,
-          "wave_dir": 291,
-          "wind_ms": 10.3,
-          "wind_dir": 267.2
+          "wave_m": 2.82,
+          "period_s": 8.0,
+          "wave_dir": 290,
+          "wind_ms": 12.6,
+          "wind_dir": 267.3
         },
         {
           "hour": 16,
-          "wave_m": 2.92,
-          "period_s": 8.1,
-          "wave_dir": 292,
-          "wind_ms": 10.3,
-          "wind_dir": 267.2
+          "wave_m": 2.8,
+          "period_s": 7.9,
+          "wave_dir": 291,
+          "wind_ms": 12.0,
+          "wind_dir": 267.5
         },
         {
           "hour": 17,
-          "wave_m": 2.9,
-          "period_s": 8.05,
-          "wave_dir": 292,
-          "wind_ms": 8.6,
-          "wind_dir": 289.3
+          "wave_m": 2.78,
+          "period_s": 7.85,
+          "wave_dir": 291,
+          "wind_ms": 12.3,
+          "wind_dir": 271.9
         }
       ]
     },
@@ -625,11 +477,11 @@
       "wind_note": "רוח 35 קמ״ש מהים (4surfers) — צ׳ופי כבד, מוריד ל־צהוב לכל היותר — כדאי לשקול חוף מוגן: בר כוכבא ליד מרינה אשקלון — כיווני הרוח חלוקים בין המקורות (4surfers מהים, met.no מהצד) — מוריד דרגה",
       "wind_disputed": true,
       "morning_best_hour": 6,
-      "morning_surf_m": 1.82,
-      "morning_wave_m": 2.14,
-      "morning_period_s": 7.5,
-      "morning_wind_ms": 2.7,
-      "morning_wind_dir": 6.9,
+      "morning_surf_m": 1.87,
+      "morning_wave_m": 2.2,
+      "morning_period_s": 7.35,
+      "morning_wind_ms": 3.7,
+      "morning_wind_dir": 349.0,
       "fs4_morning": {
         "hour": 6,
         "surf_m": 2.9,
@@ -641,114 +493,114 @@
       },
       "fs4_score_source": true,
       "best_hour": 6,
-      "wave_m": 2.14,
-      "period_s": 7.5,
+      "wave_m": 2.2,
+      "period_s": 7.35,
       "wave_dir": 306,
-      "wind_ms": 2.7,
-      "wind_dir": 6.9,
+      "wind_ms": 3.7,
+      "wind_dir": 349.0,
       "wind_label": "sideshore",
       "hours": [
         {
           "hour": 6,
-          "wave_m": 2.14,
-          "period_s": 7.5,
+          "wave_m": 2.2,
+          "period_s": 7.35,
           "wave_dir": 306,
-          "wind_ms": 2.7,
-          "wind_dir": 6.9,
-          "surf_m": 1.82,
+          "wind_ms": 3.7,
+          "wind_dir": 349.0,
+          "surf_m": 1.87,
           "wind_bad": false
         },
         {
           "hour": 7,
-          "wave_m": 2.1,
-          "period_s": 7.5,
-          "wave_dir": 308,
-          "wind_ms": 2.7,
-          "wind_dir": 6.9,
-          "surf_m": 1.78,
+          "wave_m": 2.14,
+          "period_s": 7.4,
+          "wave_dir": 306,
+          "wind_ms": 3.7,
+          "wind_dir": 349.0,
+          "surf_m": 1.82,
           "wind_bad": false
         },
         {
           "hour": 8,
-          "wave_m": 2.04,
+          "wave_m": 2.08,
           "period_s": 7.45,
-          "wave_dir": 309,
-          "wind_ms": 2.7,
-          "wind_dir": 6.9,
-          "surf_m": 1.73,
+          "wave_dir": 307,
+          "wind_ms": 3.7,
+          "wind_dir": 349.0,
+          "surf_m": 1.77,
           "wind_bad": false
         },
         {
           "hour": 9,
-          "wave_m": 2.0,
-          "period_s": 7.4,
-          "wave_dir": 310,
-          "wind_ms": 2.7,
-          "wind_dir": 6.9
+          "wave_m": 2.02,
+          "period_s": 7.45,
+          "wave_dir": 308,
+          "wind_ms": 3.7,
+          "wind_dir": 349.0
         },
         {
           "hour": 10,
-          "wave_m": 1.96,
-          "period_s": 7.35,
-          "wave_dir": 312,
-          "wind_ms": 2.7,
-          "wind_dir": 6.9
+          "wave_m": 1.98,
+          "period_s": 7.5,
+          "wave_dir": 309,
+          "wind_ms": 3.7,
+          "wind_dir": 349.0
         },
         {
           "hour": 11,
           "wave_m": 1.92,
-          "period_s": 7.25,
-          "wave_dir": 313,
-          "wind_ms": 6.0,
-          "wind_dir": 333.2
+          "period_s": 7.45,
+          "wave_dir": 310,
+          "wind_ms": 5.9,
+          "wind_dir": 318.1
         },
         {
           "hour": 12,
           "wave_m": 1.88,
-          "period_s": 7.15,
-          "wave_dir": 314,
-          "wind_ms": 6.0,
-          "wind_dir": 333.2
+          "period_s": 7.35,
+          "wave_dir": 311,
+          "wind_ms": 5.9,
+          "wind_dir": 318.1
         },
         {
           "hour": 13,
-          "wave_m": 1.86,
-          "period_s": 7.1,
-          "wave_dir": 314,
-          "wind_ms": 6.0,
-          "wind_dir": 333.2
+          "wave_m": 1.84,
+          "period_s": 7.25,
+          "wave_dir": 311,
+          "wind_ms": 5.9,
+          "wind_dir": 318.1
         },
         {
           "hour": 14,
-          "wave_m": 1.82,
-          "period_s": 7.0,
-          "wave_dir": 315,
-          "wind_ms": 6.0,
-          "wind_dir": 333.2
+          "wave_m": 1.8,
+          "period_s": 7.15,
+          "wave_dir": 312,
+          "wind_ms": 5.9,
+          "wind_dir": 318.1
         },
         {
           "hour": 15,
-          "wave_m": 1.78,
-          "period_s": 6.95,
-          "wave_dir": 316,
-          "wind_ms": 6.0,
-          "wind_dir": 333.2
+          "wave_m": 1.76,
+          "period_s": 7.05,
+          "wave_dir": 313,
+          "wind_ms": 5.9,
+          "wind_dir": 318.1
         },
         {
           "hour": 16,
-          "wave_m": 1.74,
-          "period_s": 6.9,
-          "wave_dir": 316,
-          "wind_ms": 6.0,
-          "wind_dir": 333.2
+          "wave_m": 1.72,
+          "period_s": 6.95,
+          "wave_dir": 314,
+          "wind_ms": 5.9,
+          "wind_dir": 318.1
         },
         {
           "hour": 17,
-          "wave_m": 1.7,
+          "wave_m": 1.68,
           "period_s": 6.85,
-          "wave_dir": 317,
-          "wind_ms": 2.7,
-          "wind_dir": 331.8
+          "wave_dir": 315,
+          "wind_ms": 2.6,
+          "wind_dir": 310.8
         }
       ]
     },
@@ -767,11 +619,11 @@
       "wind_note": "רוח 17 קמ״ש מהצד (4surfers)",
       "wind_disputed": false,
       "morning_best_hour": 6,
-      "morning_surf_m": 0.76,
-      "morning_wave_m": 1.08,
-      "morning_period_s": 6.7,
-      "morning_wind_ms": 5.1,
-      "morning_wind_dir": 183.7,
+      "morning_surf_m": 0.74,
+      "morning_wave_m": 1.06,
+      "morning_period_s": 6.3,
+      "morning_wind_ms": 5.0,
+      "morning_wind_dir": 185.9,
       "fs4_morning": {
         "hour": 6,
         "surf_m": 2.0,
@@ -783,114 +635,114 @@
       },
       "fs4_score_source": true,
       "best_hour": 6,
-      "wave_m": 1.08,
-      "period_s": 6.7,
-      "wave_dir": 319,
-      "wind_ms": 5.1,
-      "wind_dir": 183.7,
+      "wave_m": 1.06,
+      "period_s": 6.3,
+      "wave_dir": 318,
+      "wind_ms": 5.0,
+      "wind_dir": 185.9,
       "wind_label": "sideshore",
       "hours": [
         {
           "hour": 6,
-          "wave_m": 1.08,
-          "period_s": 6.7,
-          "wave_dir": 319,
-          "wind_ms": 5.1,
-          "wind_dir": 183.7,
-          "surf_m": 0.76,
+          "wave_m": 1.06,
+          "period_s": 6.3,
+          "wave_dir": 318,
+          "wind_ms": 5.0,
+          "wind_dir": 185.9,
+          "surf_m": 0.74,
           "wind_bad": false
         },
         {
           "hour": 7,
           "wave_m": 1.04,
-          "period_s": 6.7,
-          "wave_dir": 319,
-          "wind_ms": 5.1,
-          "wind_dir": 183.7,
+          "period_s": 6.15,
+          "wave_dir": 317,
+          "wind_ms": 5.0,
+          "wind_dir": 185.9,
           "surf_m": 0.73,
           "wind_bad": false
         },
         {
           "hour": 8,
           "wave_m": 1.0,
-          "period_s": 6.65,
-          "wave_dir": 318,
-          "wind_ms": 5.1,
-          "wind_dir": 183.7,
+          "period_s": 6.0,
+          "wave_dir": 315,
+          "wind_ms": 5.0,
+          "wind_dir": 185.9,
           "surf_m": 0.7,
           "wind_bad": false
         },
         {
           "hour": 9,
           "wave_m": 0.98,
-          "period_s": 6.6,
-          "wave_dir": 317,
-          "wind_ms": 5.1,
-          "wind_dir": 183.7
+          "period_s": 5.85,
+          "wave_dir": 311,
+          "wind_ms": 5.0,
+          "wind_dir": 185.9
         },
         {
           "hour": 10,
-          "wave_m": 0.94,
-          "period_s": 6.5,
-          "wave_dir": 316,
-          "wind_ms": 5.1,
-          "wind_dir": 183.7
+          "wave_m": 0.96,
+          "period_s": 5.75,
+          "wave_dir": 308,
+          "wind_ms": 5.0,
+          "wind_dir": 185.9
         },
         {
           "hour": 11,
-          "wave_m": 0.92,
-          "period_s": 6.45,
-          "wave_dir": 315,
-          "wind_ms": 3.4,
-          "wind_dir": 235.8
+          "wave_m": 0.94,
+          "period_s": 5.65,
+          "wave_dir": 304,
+          "wind_ms": 5.2,
+          "wind_dir": 228.2
         },
         {
           "hour": 12,
-          "wave_m": 0.9,
-          "period_s": 6.45,
-          "wave_dir": 313,
-          "wind_ms": 3.4,
-          "wind_dir": 235.8
+          "wave_m": 0.92,
+          "period_s": 5.6,
+          "wave_dir": 302,
+          "wind_ms": 5.2,
+          "wind_dir": 228.2
         },
         {
           "hour": 13,
-          "wave_m": 0.88,
-          "period_s": 6.45,
-          "wave_dir": 312,
-          "wind_ms": 3.4,
-          "wind_dir": 235.8
+          "wave_m": 0.92,
+          "period_s": 5.55,
+          "wave_dir": 301,
+          "wind_ms": 5.2,
+          "wind_dir": 228.2
         },
         {
           "hour": 14,
-          "wave_m": 0.86,
-          "period_s": 6.45,
-          "wave_dir": 310,
-          "wind_ms": 3.4,
-          "wind_dir": 235.8
+          "wave_m": 0.9,
+          "period_s": 5.5,
+          "wave_dir": 299,
+          "wind_ms": 5.2,
+          "wind_dir": 228.2
         },
         {
           "hour": 15,
-          "wave_m": 0.86,
-          "period_s": 6.5,
-          "wave_dir": 308,
-          "wind_ms": 3.4,
-          "wind_dir": 235.8
+          "wave_m": 0.9,
+          "period_s": 5.5,
+          "wave_dir": 298,
+          "wind_ms": 5.2,
+          "wind_dir": 228.2
         },
         {
           "hour": 16,
-          "wave_m": 0.84,
-          "period_s": 6.55,
-          "wave_dir": 307,
-          "wind_ms": 3.4,
-          "wind_dir": 235.8
+          "wave_m": 0.92,
+          "period_s": 5.5,
+          "wave_dir": 297,
+          "wind_ms": 5.2,
+          "wind_dir": 228.2
         },
         {
           "hour": 17,
-          "wave_m": 0.84,
-          "period_s": 6.6,
-          "wave_dir": 305,
-          "wind_ms": 3.4,
-          "wind_dir": 158.0
+          "wave_m": 0.92,
+          "period_s": 5.5,
+          "wave_dir": 296,
+          "wind_ms": 4.2,
+          "wind_dir": 179.8
         }
       ]
     },
@@ -909,11 +761,11 @@
       "wind_note": "רוח 9 קמ״ש מהיבשה (4surfers) — גלאס, מחליקה את הגלים — כיווני הרוח חלוקים בין המקורות (4surfers מהיבשה, met.no מהצד) — מוריד דרגה",
       "wind_disputed": true,
       "morning_best_hour": 6,
-      "morning_surf_m": 0.56,
-      "morning_wave_m": 0.8,
-      "morning_period_s": 6.45,
-      "morning_wind_ms": 4.6,
-      "morning_wind_dir": 165.3,
+      "morning_surf_m": 0.51,
+      "morning_wave_m": 1.02,
+      "morning_period_s": 5.7,
+      "morning_wind_ms": 6.4,
+      "morning_wind_dir": 186.5,
       "fs4_morning": {
         "hour": 6,
         "surf_m": 0.8,
@@ -925,114 +777,262 @@
       },
       "fs4_score_source": true,
       "best_hour": 6,
-      "wave_m": 0.8,
-      "period_s": 6.45,
-      "wave_dir": 295,
-      "wind_ms": 4.6,
-      "wind_dir": 165.3,
+      "wave_m": 1.02,
+      "period_s": 5.7,
+      "wave_dir": 292,
+      "wind_ms": 6.4,
+      "wind_dir": 186.5,
       "wind_label": "sideshore",
       "hours": [
         {
           "hour": 6,
-          "wave_m": 0.8,
-          "period_s": 6.45,
-          "wave_dir": 295,
-          "wind_ms": 4.6,
-          "wind_dir": 165.3,
-          "surf_m": 0.56,
+          "wave_m": 1.02,
+          "period_s": 5.7,
+          "wave_dir": 292,
+          "wind_ms": 6.4,
+          "wind_dir": 186.5,
+          "surf_m": 0.51,
           "wind_bad": false
         },
         {
           "hour": 7,
-          "wave_m": 0.78,
-          "period_s": 6.25,
-          "wave_dir": 293,
-          "wind_ms": 4.6,
-          "wind_dir": 165.3,
-          "surf_m": 0.55,
+          "wave_m": 1.0,
+          "period_s": 5.6,
+          "wave_dir": 291,
+          "wind_ms": 6.4,
+          "wind_dir": 186.5,
+          "surf_m": 0.5,
           "wind_bad": false
         },
         {
           "hour": 8,
-          "wave_m": 0.78,
-          "period_s": 6.05,
+          "wave_m": 0.98,
+          "period_s": 5.55,
           "wave_dir": 291,
-          "wind_ms": 4.6,
-          "wind_dir": 165.3,
-          "surf_m": 0.55,
+          "wind_ms": 6.4,
+          "wind_dir": 186.5,
+          "surf_m": 0.49,
           "wind_bad": false
         },
         {
           "hour": 9,
-          "wave_m": 0.76,
-          "period_s": 6.0,
-          "wave_dir": 291,
-          "wind_ms": 4.6,
-          "wind_dir": 165.3
+          "wave_m": 0.98,
+          "period_s": 5.5,
+          "wave_dir": 290,
+          "wind_ms": 6.4,
+          "wind_dir": 186.5
         },
         {
           "hour": 10,
-          "wave_m": 0.74,
-          "period_s": 5.95,
-          "wave_dir": 291,
-          "wind_ms": 4.6,
-          "wind_dir": 165.3
+          "wave_m": 0.96,
+          "period_s": 5.4,
+          "wave_dir": 288,
+          "wind_ms": 6.4,
+          "wind_dir": 186.5
         },
         {
           "hour": 11,
-          "wave_m": 0.72,
-          "period_s": 5.95,
-          "wave_dir": 291,
-          "wind_ms": 3.5,
-          "wind_dir": 239.2
+          "wave_m": 0.96,
+          "period_s": 5.35,
+          "wave_dir": 287,
+          "wind_ms": 4.5,
+          "wind_dir": 234.0
         },
         {
           "hour": 12,
-          "wave_m": 0.7,
-          "period_s": 5.95,
-          "wave_dir": 292,
-          "wind_ms": 3.5,
-          "wind_dir": 239.2
+          "wave_m": 0.94,
+          "period_s": 5.3,
+          "wave_dir": 286,
+          "wind_ms": 4.5,
+          "wind_dir": 234.0
         },
         {
           "hour": 13,
-          "wave_m": 0.66,
-          "period_s": 5.9,
-          "wave_dir": 293,
-          "wind_ms": 3.5,
-          "wind_dir": 239.2
+          "wave_m": 0.94,
+          "period_s": 5.25,
+          "wave_dir": 286,
+          "wind_ms": 4.5,
+          "wind_dir": 234.0
         },
         {
           "hour": 14,
-          "wave_m": 0.64,
-          "period_s": 5.9,
+          "wave_m": 0.92,
+          "period_s": 5.2,
+          "wave_dir": 285,
+          "wind_ms": 4.5,
+          "wind_dir": 234.0
+        },
+        {
+          "hour": 15,
+          "wave_m": 0.9,
+          "period_s": 5.2,
+          "wave_dir": 286,
+          "wind_ms": 4.5,
+          "wind_dir": 234.0
+        },
+        {
+          "hour": 16,
+          "wave_m": 0.86,
+          "period_s": 5.2,
+          "wave_dir": 287,
+          "wind_ms": 4.5,
+          "wind_dir": 234.0
+        },
+        {
+          "hour": 17,
+          "wave_m": 0.84,
+          "period_s": 5.2,
+          "wave_dir": 288,
+          "wind_ms": 2.6,
+          "wind_dir": 164.1
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "score": "FLAT",
+      "morning_window": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "wind_kmh": 11,
+      "wind_dir_deg": 66,
+      "wind_class": "offshore",
+      "wind_source": "4surfers",
+      "wind_note": "רוח 11 קמ״ש מהיבשה (4surfers) — גלאס, מחליקה את הגלים — כיווני הרוח חלוקים בין המקורות (4surfers מהיבשה, met.no מהצד) — מוריד דרגה",
+      "wind_disputed": true,
+      "morning_best_hour": 6,
+      "morning_surf_m": 0.17,
+      "morning_wave_m": 0.58,
+      "morning_period_s": 4.8,
+      "morning_wind_ms": 3.3,
+      "morning_wind_dir": 168.3,
+      "fs4_morning": {
+        "hour": 6,
+        "surf_m": 0.6,
+        "period_s": 5.6,
+        "wind_kts": 6,
+        "wind_dir": 66,
+        "desc": "ברך",
+        "swell_m": 0.53
+      },
+      "fs4_score_source": true,
+      "best_hour": 17,
+      "wave_m": 0.64,
+      "period_s": 5.55,
+      "wave_dir": 297,
+      "wind_ms": 3.0,
+      "wind_dir": 68.6,
+      "wind_label": "offshore (מזרחית, נקי)",
+      "hours": [
+        {
+          "hour": 6,
+          "wave_m": 0.58,
+          "period_s": 4.8,
+          "wave_dir": 293,
+          "wind_ms": 3.3,
+          "wind_dir": 168.3,
+          "surf_m": 0.17,
+          "wind_bad": false
+        },
+        {
+          "hour": 7,
+          "wave_m": 0.58,
+          "period_s": 4.8,
+          "wave_dir": 293,
+          "wind_ms": 3.3,
+          "wind_dir": 168.3,
+          "surf_m": 0.17,
+          "wind_bad": false
+        },
+        {
+          "hour": 8,
+          "wave_m": 0.58,
+          "period_s": 4.85,
+          "wave_dir": 293,
+          "wind_ms": 3.3,
+          "wind_dir": 168.3,
+          "surf_m": 0.17,
+          "wind_bad": false
+        },
+        {
+          "hour": 9,
+          "wave_m": 0.58,
+          "period_s": 4.9,
           "wave_dir": 294,
-          "wind_ms": 3.5,
-          "wind_dir": 239.2
+          "wind_ms": 3.3,
+          "wind_dir": 168.3,
+          "surf_m": 0.17,
+          "wind_bad": false
+        },
+        {
+          "hour": 10,
+          "wave_m": 0.58,
+          "period_s": 4.95,
+          "wave_dir": 294,
+          "wind_ms": 3.3,
+          "wind_dir": 168.3,
+          "surf_m": 0.17,
+          "wind_bad": false
+        },
+        {
+          "hour": 11,
+          "wave_m": 0.58,
+          "period_s": 5.0,
+          "wave_dir": 295,
+          "wind_ms": 2.9,
+          "wind_dir": 322.2
+        },
+        {
+          "hour": 12,
+          "wave_m": 0.58,
+          "period_s": 5.05,
+          "wave_dir": 296,
+          "wind_ms": 2.9,
+          "wind_dir": 322.2
+        },
+        {
+          "hour": 13,
+          "wave_m": 0.6,
+          "period_s": 5.15,
+          "wave_dir": 296,
+          "wind_ms": 2.9,
+          "wind_dir": 322.2
+        },
+        {
+          "hour": 14,
+          "wave_m": 0.6,
+          "period_s": 5.25,
+          "wave_dir": 297,
+          "wind_ms": 2.9,
+          "wind_dir": 322.2
         },
         {
           "hour": 15,
           "wave_m": 0.62,
-          "period_s": 5.9,
-          "wave_dir": 295,
-          "wind_ms": 3.5,
-          "wind_dir": 239.2
+          "period_s": 5.35,
+          "wave_dir": 297,
+          "wind_ms": 2.9,
+          "wind_dir": 322.2
         },
         {
           "hour": 16,
-          "wave_m": 0.6,
-          "period_s": 5.85,
-          "wave_dir": 295,
-          "wind_ms": 3.5,
-          "wind_dir": 239.2
+          "wave_m": 0.62,
+          "period_s": 5.45,
+          "wave_dir": 297,
+          "wind_ms": 2.9,
+          "wind_dir": 322.2
         },
         {
           "hour": 17,
-          "wave_m": 0.58,
-          "period_s": 5.85,
-          "wave_dir": 296,
-          "wind_ms": 2.2,
-          "wind_dir": 147.9
+          "wave_m": 0.64,
+          "period_s": 5.55,
+          "wave_dir": 297,
+          "wind_ms": 3.0,
+          "wind_dir": 68.6
         }
       ]
     }
